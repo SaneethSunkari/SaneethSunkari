@@ -68,8 +68,6 @@ DOI: [10.5281/zenodo.25665528](https://doi.org/10.5281/zenodo.25665528)
 
 Repo: https://github.com/SaneethSunkari/gps-continual-learning
 
-## Also building
-
 **[Supplier Intelligence Lakehouse](https://github.com/SaneethSunkari/supplier-intelligence-lakehouse)**
 
 Multi-source Bronze/Silver/Gold pipeline with schema standardization, fuzzy deduplication, data quality rules, Airflow orchestration, and analytics marts.
@@ -97,5 +95,5 @@ Repo: https://github.com/SaneethSunkari/healthcare-data-platform
 [![GitHub](assets/github-badge.svg)](https://github.com/SaneethSunkari)
 
 - LinkedIn: [linkedin.com/in/ssaneeth](https://www.linkedin.com/in/ssaneeth)
-- Email (academic): ssunkari@umassd.edu - saneeth415@gmail.com
+- Email : saneeth415@gmail.com
 - GitHub: [github.com/SaneethSunkari](https://github.com/SaneethSunkari)
