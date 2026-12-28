@@ -97,5 +97,5 @@ Repo: https://github.com/SaneethSunkari/healthcare-data-platform
 [![GitHub](assets/github-badge.svg)](https://github.com/SaneethSunkari)
 
 - LinkedIn: [linkedin.com/in/ssaneeth](https://www.linkedin.com/in/ssaneeth)
-- Email (academic): ssunkari@umassd.edu
+- Email (academic): ssunkari@umassd.edu - saneeth415@gmail.com
 - GitHub: [github.com/SaneethSunkari](https://github.com/SaneethSunkari)
